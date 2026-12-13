@@ -1,6 +1,6 @@
 # 📐 MathLab — Interactive Mathematical Foundations of AI & ML
 
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://YOUR-APP-LINK.streamlit.app)
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://day01mathlab-puruiitb.streamlit.app)
 ![Python 3.12](https://img.shields.io/badge/Python-3.12-blue)
 ![Tests](https://img.shields.io/badge/Pytest-14%20Passed-brightgreen)
 
@@ -40,7 +40,7 @@ Day01_MathLab/
 ## 🚀 Run Locally
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/Day01_MathLab.git
+git clone https://github.com/Puru1209/Day01_MathLab.git
 cd Day01_MathLab
 pip install -r requirements.txt
 
